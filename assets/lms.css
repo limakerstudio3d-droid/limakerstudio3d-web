@@ -148,3 +148,36 @@ footer.lms-pie .legal{border-top:1px solid #2a2a2c;margin-top:36px;padding-top:1
  .wa-flotante{display:none}
  body{padding-bottom:50px}
 }
+/* cotizador LMS 3D */
+.cot{display:grid;grid-template-columns:340px 1fr;gap:40px;align-items:start}
+.cot-info{background:#fff;border:1px solid var(--linea);border-radius:6px;padding:28px;position:sticky;top:120px}
+.cot-info h3{margin:0 0 14px}
+.cot-info p{margin:0 0 14px;font-size:15px}
+.cot-info a{color:var(--cobre);text-decoration:none;font-weight:600}
+.cot-form{background:#fff;border:1px solid var(--linea);border-radius:6px;padding:34px}
+.cot-form h2{margin:0 0 6px;font-size:26px}
+.cot-form fieldset{border:0;border-top:1px solid var(--linea);padding:22px 0 6px;margin:18px 0 0}
+.cot-form legend{font-family:'Montserrat';font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cobre);padding-right:10px}
+.cot-form .fila{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.cot-form .campo{display:flex;flex-direction:column}
+.cot-form .campo.completo{grid-column:1/-1}
+.cot-form label{font-size:14px;font-weight:600;color:var(--grafito);margin-bottom:6px}
+.cot-form .req{color:var(--cobre)}
+.cot-form input,.cot-form select,.cot-form textarea{font:inherit;font-size:15px;padding:11px 12px;border:1px solid #cfcac0;border-radius:4px;background:var(--hueso);color:var(--texto)}
+.cot-form textarea{min-height:130px;resize:vertical}
+.cot-form input:focus,.cot-form select:focus,.cot-form textarea:focus{outline:2px solid var(--cobre);outline-offset:0;border-color:var(--cobre);background:#fff}
+.cot-form .ayuda{font-size:12.5px;color:var(--piedra);margin-top:4px}
+.cot-form .error{display:none;font-size:12.5px;color:#b3261e;margin-top:4px}
+.cot-form .campo.mal input,.cot-form .campo.mal select,.cot-form .campo.mal textarea{border-color:#b3261e}
+.cot-form .campo.mal .error{display:block}
+.cot-form .check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;margin-top:14px}
+.cot-form .check input{margin-top:3px;accent-color:var(--cobre)}
+.cot-form .check.mal span{color:#b3261e}
+.cot-form .trampa{position:absolute;left:-9999px}
+.cot-form .enviar{margin-top:24px;width:100%;font-size:16px;padding:15px}
+.aviso-form{display:none;margin-top:12px;font-size:14px}
+.aviso-form.err{display:block;color:#b3261e}
+.gracias{display:none;text-align:center;padding:30px 10px}
+.gracias h2{margin:0 0 8px}
+@media (max-width:980px){.cot{grid-template-columns:1fr}.cot-info{position:static}}
+@media (max-width:600px){.cot-form{padding:22px}.cot-form .fila{grid-template-columns:1fr}}
