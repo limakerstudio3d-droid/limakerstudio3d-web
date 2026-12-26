@@ -89,6 +89,7 @@ footer a{color:#fff}
 }
 @media (max-width:600px){.fila{grid-template-columns:1fr}.tarjeta{padding:20px}}
 </style>
+<script src="assets/analytics.js"></script>
 </head>
 <body>
 
@@ -322,6 +323,7 @@ const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxuIvPXPxgUE-_UQagAE
       document.getElementById('g-nombre').textContent = form.nombre.value.trim();
       form.style.display = 'none';
       document.getElementById('gracias').style.display = 'block';
+      if (window.gtag) gtag('event', 'generate_lead', { servicio: (datos.get('necesidad') || ''), origen: (datos.get('origen') || '') });
       window.scrollTo({ top: document.querySelector('.cuerpo').offsetTop - 90, behavior: 'smooth' });
     } catch (err) {
       aviso.textContent = 'No pudimos enviar el formulario. Revisa tu conexión o escríbenos por WhatsApp al +51 942 637 380.';
